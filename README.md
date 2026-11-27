@@ -6,13 +6,6 @@ A simplified query optimization system that demonstrates core database optimizat
 
 This project is an educational Toy Query Planner designed to demonstrate the fundamental pipeline of database query optimization. It takes high-level SQL queries, translates them into a formal Relational Algebra (RA) Tree, applies a heuristic optimization rule, and executes the resulting plan against an in-memory data catalog.
 
-## Team Members
-
-- Tanzim Rahman (202581528)
-- Dibya Rani Saru Magar (202487865)
-- Priyanka Saha (202387432)
-- Durga Khanal (202488114)
-
 **Institution:** Memorial University of Newfoundland  
 **Program:** Master's in Software Engineering  
 **Course:** COMP 4754
