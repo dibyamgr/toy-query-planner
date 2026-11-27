@@ -84,6 +84,8 @@ def run_sql_api(sql_query: str) -> List[Dict[str, Any]]:
         return []
 
 # --- Demo Execution ---
+
+
 if __name__ == "__main__":
     SQL_QUERY = "SELECT id, name, age + 100 FROM t1 WHERE id < 6 LIMIT 3"
     
